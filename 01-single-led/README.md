@@ -5,7 +5,7 @@ Build a basic LED circuit and understand how an LED works.
 
 ## Project Photograph
 
-![Single LED Circuit](single-led-circuit.jpg)
+![Single LED Circuit](single%20led.jpg)
 
 ## Components Used
 - LED
