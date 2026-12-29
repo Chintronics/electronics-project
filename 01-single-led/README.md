@@ -3,6 +3,11 @@
 ## Objective
 Build a basic LED circuit and understand how an LED works.
 
+## Project Photograph
+
+![Single LED Circuit]
+(single-led-circuit.jpg)
+
 ## Components Used
 - LED
 - Resistor
